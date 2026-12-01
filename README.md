@@ -47,12 +47,27 @@ Network: Ethereum Sepolia
 - Approve LAND: https://sepolia.etherscan.io/tx/0xa966f876fe46c421a559d589fa883c573d24c8d4831e78b725f94c38d95f76db
 - Sell 20 LAND: https://sepolia.etherscan.io/tx/0x4b75f97f6c019f7ee373ff8fe1743b2ba960f03a7e293f54d0e6766044b3f325
 
-### Final Balances
+### Demonstration Balances
 
-| Token | Student Wallet | Liquidity Pool |
-|---|---:|---:|
-| Mock USDC | 180 | 820 |
-| LAND | 0 | 100 |
+The following balance progression is calculated from the demonstrated transaction sequence. The wallet balances were shown in the frontend, while the pool balances are based on the initial liquidity and token transfers.
+
+| Stage | Wallet mUSDC | Wallet LAND | Pool mUSDC | Pool LAND |
+|---|---:|---:|---:|---:|
+| Initialize pool | 0 | 0 | 1,000 | 100 |
+| Request 100 mUSDC | 100 | 0 | 900 | 100 |
+| Buy 20 LAND | 80 | 20 | 920 | 80 |
+| Advance five years | 80 | 20 | 920 | 80 |
+| Sell 20 LAND | 180 | 0 | 820 | 100 |
+
+All USDC amounts refer to mock USDC.
+
+### Historical View
+
+After selling 20 LAND, the on-chain year and viewing year were both 5, and the price was 5 mock USDC per LAND.
+
+Selecting **Return to Year 0** changed the viewing year to 0 and displayed the historical price of 1 mock USDC per LAND. The on-chain year remained 5, and all wallet and pool balances stayed unchanged.
+
+Selecting **View current year** returned the viewing year to 5, with a price of 5 mock USDC per LAND. All balances remained unchanged.
 
 ### Explanation
 
