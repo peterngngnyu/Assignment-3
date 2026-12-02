@@ -24,9 +24,13 @@ Use a dedicated test wallet funded with Sepolia ETH for gas. Keep `.env` and you
 ## Student Submission
 
 Name: Ming Kiu Ng
+
 NetID: mn3939
+
 Branch: students/mingkiung
+
 Network: Ethereum Sepolia
+
 
 ### Test Results
 
